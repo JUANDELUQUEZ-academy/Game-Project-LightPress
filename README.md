@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# HI
-=======
 # LightPress - Web Game Project
 
 Proyecto de desarrollo web fullstack creado para la asignatura de DevOps. LightPress es un videojuego de reflejos y memoria basado en un tablero interactivo con una geometría de panal (4-3-4).
@@ -58,4 +55,3 @@ Durante la maquetación de la interfaz gráfica, se priorizó la fidelidad al wi
 
 ---
 *Documentación mantenida por el equipo de ingeniería de Los Cachorros.*
->>>>>>> backend
